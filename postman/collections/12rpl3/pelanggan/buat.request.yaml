@@ -1,0 +1,17 @@
+$kind: http-request
+name: buat
+url: http://localhost:8000/api/pelanggan
+method: POST
+headers:
+  - key: Accept
+    value: application/json
+    disabled: true
+    description: ""
+body:
+  type: json
+  content: '{"nama_pelanggan":"abdan","alamat":"cimahi"}'
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 1786675297179

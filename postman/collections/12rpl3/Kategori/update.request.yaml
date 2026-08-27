@@ -1,0 +1,12 @@
+$kind: http-request
+name: update
+url: http://localhost:8000/api/kategori/4
+method: PUT
+body:
+  type: json
+  content: "  {\"nama_kategori\":\"makanan\"}\r\n"
+auth:
+  type: bearer
+  credentials:
+    token: 3|re4EbIooQcAqgnQ0Y4OQgMFr2EzerPQRG82bIa5Eadd144c0
+order: 3288742089737895

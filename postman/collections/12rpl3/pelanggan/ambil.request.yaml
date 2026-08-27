@@ -1,0 +1,11 @@
+$kind: http-request
+name: ambil
+url: http://localhost:8000/api/pelanggan
+method: GET
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 2547306156107386

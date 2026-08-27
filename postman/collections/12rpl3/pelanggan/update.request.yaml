@@ -1,0 +1,18 @@
+$kind: http-request
+name: update
+url: http://localhost:8000/api/pelanggan
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama_pelanggan\": \"Andi\",\r
+
+    \    \"alamat\": \"Bandung\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 3|re4EbIooQcAqgnQ0Y4OQgMFr2EzerPQRG82bIa5Eadd144c0
+order: 3716116685679379

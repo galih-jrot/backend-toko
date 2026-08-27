@@ -1,0 +1,24 @@
+$kind: http-request
+name: update
+url: http://localhost:8000/api/produk/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama_barang\":\"Bala-bala\",\r
+
+    \    \"harga_barang\":2000,\r
+
+    \    \"deskripsi\":\"Lorem Ipsum\",\r
+
+    \    \"stok\":20,\r
+
+    \    \"id_kategori\":1\r
+
+    \  }"
+auth:
+  type: bearer
+  credentials:
+    token: 1|uEwX2F2MKBGLVMk3jyqxJ8YezZJbNcWHm61r4xB81de4976d
+order: 4230073218263674

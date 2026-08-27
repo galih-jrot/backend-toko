@@ -1,0 +1,32 @@
+$kind: http-request
+name: buat
+url: http://localhost:8000/api/pesanan
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"id_pelanggan\": 1,\r
+
+    \    \"tanggal\": \"2026-08-26\",\r
+
+    \    \"items\": [\r
+
+    \        {\r
+
+    \            \"id_produk\": 1,\r
+
+    \            \"jumlah\": 5\r
+
+    \        }\r
+
+    \    ]\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 1787559985888

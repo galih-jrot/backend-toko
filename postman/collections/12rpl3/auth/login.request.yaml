@@ -1,0 +1,23 @@
+$kind: http-request
+name: login
+url: http://localhost:8000/api/login
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"galih123@gmail.com\",\r
+
+    \    \"password\": \"galih123\"\r
+
+    }"
+events:
+  - listen: test
+    script: |-
+      var res = pm.response.json();
+      if (res.token) {
+          pm.collectionVariables.set("token", res.token);
+      }
+order: 1786670675695

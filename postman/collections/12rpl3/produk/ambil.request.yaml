@@ -1,0 +1,9 @@
+$kind: http-request
+name: ambil
+url: http://localhost:8000/api/produk
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 4179282877361839

@@ -1,0 +1,18 @@
+$kind: http-request
+name: buat
+url: http://localhost:8000/api/kategori
+method: POST
+headers:
+  Accept: " application/json"
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama_kategori\": \"Elektronik\"\r
+
+    }\r\n"
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 1786670713832

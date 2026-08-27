@@ -1,0 +1,9 @@
+$kind: http-request
+name: profile
+url: http://localhost:8000/api/profile
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: 1|WazXLN1oy4MWRHWd20DZ1K7mNtFwkTbMC9gI7rSq106f94fd
+order: 4492976371064499

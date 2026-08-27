@@ -1,0 +1,24 @@
+$kind: http-request
+name: buat
+url: http://localhost:8000/api/produk
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama_barang\":\"Laptop Lenovo\",\r
+
+    \    \"harga_barang\":7500000,\r
+
+    \    \"deskripsi\":\"Lorem Ipsum\",\r
+
+    \    \"stok\":10,\r
+
+    \    \"id_kategori\":1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 2|ha9hPEszK3RjctXrPMg2j4s61AmkQ1fvWzOojtBCd9a0e82e
+order: 1787554047757
